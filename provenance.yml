@@ -5,10 +5,19 @@ artifacts:
   agentic-access/drillr-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/drillr-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/drillr-authentication.yml:
     method: searched
     evidence: declared in the artifact
   capabilities/drillr-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   changelog/drillr-changelog.yml:
@@ -23,8 +32,14 @@ artifacts:
   conventions/drillr-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/drillr-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/drillr-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/drillr-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/drillr-problem-types.yml:
     method: searched
@@ -44,7 +59,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -108,6 +123,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/drillr-lifecycle.yml:
@@ -177,6 +195,9 @@ artifacts:
   plans/drillr-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/drillr-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/drillr-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -197,6 +218,9 @@ artifacts:
     evidence: declared in the artifact
   sla/drillr-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/drillr-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/drillr-oauth-authorization-server.json:
     method: unknown
